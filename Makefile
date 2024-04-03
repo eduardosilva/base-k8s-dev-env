@@ -68,7 +68,7 @@ minikube-start:
 	# using virtualbox driver with vpn
 	# minikube start --memory=5120 --cpus=4 --vm-driver=virtualbox
 
-	 minikube start --memory=5120 --cpus=4 
+	 minikube start --memory=5120 --cpus=4 --insecure-registry "10.0.0.0/24"
 	 
 minikube-install-addons:
 	 minikube addons enable ingress
